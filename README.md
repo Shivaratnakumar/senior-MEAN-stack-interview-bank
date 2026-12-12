@@ -18,4 +18,9 @@ Current Focus Areas:
 - System Design
 - AI / RAG / Agentic AI
 
+## Companies
+
+- [7-Eleven](https://7-elevengsc.com/)
+- [Illustrate inc](https://www.illustrateinc.com/)
+
 Answers are intentionally tracked separately and will be added progressively.
