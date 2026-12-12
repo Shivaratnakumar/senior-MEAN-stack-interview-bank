@@ -22,5 +22,6 @@ Current Focus Areas:
 
 - [7-Eleven](https://7-elevengsc.com/)
 - [Illustrate inc](https://www.illustrateinc.com/)
+- [Synechron](https://www.synechron.com)
 
 Answers are intentionally tracked separately and will be added progressively.
