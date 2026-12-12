@@ -1,4 +1,4 @@
-# Senior Software Engineer Interview Bank
+# Senior MEAN stack Engineer Interview Bank
 
 This repository contains:
 
